@@ -50,6 +50,7 @@ jobs:
           name: Thawborn-windows-zip
           path: export/Thawborn-*-windows.zip
           if-no-files-found: error
+          retention-days: 3
 
       - name: Upload installer
         uses: actions/upload-artifact@v4
@@ -57,3 +58,4 @@ jobs:
           name: Thawborn-windows-installer
           path: export/Thawborn-*-setup.exe
           if-no-files-found: error
+          retention-days: 3
